@@ -36,7 +36,7 @@ jobs:
       - name: Verify BAY65 variant metadata
         run: python3 -m scripts.check_apk_metadata --build-tools "$ANDROID_HOME/build-tools/36.0.0"
   preview:
-    uses: cjgl23/github-workflows/.github/workflows/ci.yml@b25f7e44fd55ce5efd4c57175557e00789d64070
+    uses: cjgl23/github-workflows/.github/workflows/ci.yml@11d82ca11f71d4a232201119b960835aca8cb536
     with:
       project-type: generic
       run-lint: false

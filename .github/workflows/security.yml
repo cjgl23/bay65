@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   security:
-    uses: cjgl23/github-workflows/.github/workflows/security.yml@b25f7e44fd55ce5efd4c57175557e00789d64070
+    uses: cjgl23/github-workflows/.github/workflows/security.yml@11d82ca11f71d4a232201119b960835aca8cb536
 
   dependencies:
     name: Resolved dependency vulnerability scan
@@ -86,7 +86,7 @@ jobs:
         run: |
           set -euo pipefail
           curl --fail --silent --show-error --location \
-            'https://raw.githubusercontent.com/cjgl23/github-workflows/b25f7e44fd55ce5efd4c57175557e00789d64070/scripts/install_trivy.sh' \
+            'https://raw.githubusercontent.com/cjgl23/github-workflows/11d82ca11f71d4a232201119b960835aca8cb536/scripts/install_trivy.sh' \
             --output "$RUNNER_TEMP/install_trivy.sh"
           chmod +x "$RUNNER_TEMP/install_trivy.sh"
           "$RUNNER_TEMP/install_trivy.sh" "$RUNNER_TEMP/trivy-bin"
